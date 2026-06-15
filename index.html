@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lưu Bút Cuối Cấp</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tabs">
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('guestbook')">Guestbook</button>
+    </div>
+
+    <!-- HOME -->
+
+    <section id="home" class="page active">
+
+        <div class="book">
+
+            <div class="right full-page">
+
+                <h1> Lưu Bút </h1>
+
+                <div class="note">
+
+                    Vậy là hành trình 3 năm cấp ba của mình đã khép lại. Trước khi bước sang một chặng đường mới, mình mong có thể lưu giữ lại những kỷ niệm đẹp cùng mọi người. Hi vọng mọi người dành chút thời gian để gửi vài dòng tâm sự, nhận xét, lời nhắn nhủ hay góp ý cho mình nhee. Đó sẽ là món quà ý nghĩa và là hành trang quý giá để mình tiếp tục trưởng thành hơn trong tương lai.
+
+                    <br><br>
+
+                    Cảm ơn mọi người rất nhiều 💖
+
+                </div>
+
+                <!-- Polaroid 1 -->
+
+                <div class="polaroid polaroid1">
+
+                    <img src="assets/photo1.jpg">
+
+                </div>
+
+                <!-- Polaroid 2 -->
+
+                <div class="polaroid polaroid2">
+
+                    <img src="assets/photo2.jpg">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GUESTBOOK -->
+
+    <section id="guestbook" class="page">
+
+        <h2>💌 Guestbook</h2>
+
+        <input
+        id="name"
+        placeholder="Cho Hlinh xin tên của bạn nhenn">
+
+        <textarea
+        id="message"
+        placeholder="Viết gì đó vào đây nè"
+        rows="5"></textarea>
+
+        <button onclick="addMessage()">
+            Gửi
+        </button>
+
+        <div id="messages"></div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
